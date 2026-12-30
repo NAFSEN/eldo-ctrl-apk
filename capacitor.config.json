@@ -1,0 +1,11 @@
+{
+  "appId": "net.tail329720.eldoctrl",
+  "appName": "ELDO CTRL",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#060811"
+  }
+}
